@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ĐẠI HỘI TDTT XÃ KON GANG 2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Be Vietnam Pro',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+linear-gradient(
+rgba(0,0,0,.72),
+rgba(0,0,0,.82)
+),
+url('SAN-TRUONG-NAM-YANG.png');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+color:white;
+overflow-x:hidden;
+
+}
+
+/* ================= LOADING ================= */
+
+.loading-screen{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background:#000;
+
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+
+z-index:999999;
+
+transition:.5s;
+
+}
+
+.loader{
+
+width:90px;
+height:90px;
+
+border:8px solid rgba(255,255,255,.2);
+border-top:8px solid gold;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+}
+
+.loading-text{
+
+margin-top:20px;
+font-size:22px;
+font-weight:800;
+letter-spacing:2px;
+
+}
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+/* ================= HEADER ================= */
+
+.top-header{
+
+background:linear-gradient(90deg,#00164d,#003399,#00164d);
+
+padding:10px 20px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+
+border-bottom:4px solid gold;
+
+}
+
+.logo-area{
+
+display:flex;
+align-items:center;
+gap:15px;
+
+}
+
+.logo{
+
+width:90px;
+height:90px;
+
+border-radius:50%;
+overflow:hidden;
+
+background:white;
+
+}
+
+.logo img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+.title-area{
+
+text-align:center;
+
+}
+
+.main-title{
+
+font-size:42px;
+font-weight:900;
+color:#ffd700;
+
+animation:titleBlink 1s infinite;
+
+}
+
+.sub-title{
+
+font-size:24px;
+font-weight:700;
+
+}
+
+@keyframes titleBlink{
+
+50%{
+opacity:.7;
+}
+
+}
+
+.live-box{
+
+display:flex;
+align-items:center;
+gap:15px;
+
+}
+
+.live{
+
+background:red;
+padding:10px 20px;
+border-radius:10px;
+
+font-weight:700;
+
+animation:liveBlink 1s infinite;
+
+}
+
+@keyframes liveBlink{
+
+50%{
+opacity:.5;
+}
+
+}
+
+.clock-box{
+
+background:black;
+padding:10px 20px;
+border-radius:10px;
+
+border:2px solid #00ff00;
+
+text-align:center;
+
+}
+
+.clock{
+
+font-size:32px;
+font-weight:bold;
+font-family:monospace;
+
+color:#00ff00;
+
+}
+
+.date{
+
+margin-top:5px;
+font-size:14px;
+
+}
+
+/* ================= MENU ================= */
+
+.menu{
+
+background:#002b8a;
+padding:14px;
+
+position:sticky;
+top:0;
+
+z-index:999;
+
+}
+
+.menu ul{
+
+display:flex;
+justify-content:center;
+gap:25px;
+
+list-style:none;
+flex-wrap:wrap;
+
+}
+
+.menu a{
+
+color:white;
+text-decoration:none;
+font-weight:700;
+
+transition:.3s;
+
+}
+
+.menu a:hover{
+
+color:gold;
+
+}
+
+/* ================= BUTTON ================= */
+
+.top-buttons{
+
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+
+padding:15px;
+
+background:#00164d;
+
+}
+
+.btn{
+
+padding:12px 20px;
+border:none;
+border-radius:12px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.3s;
+
+color:white;
+
+}
+
+.btn:hover{
+
+transform:scale(1.05);
+
+}
+
+.btn-green{
+background:#00a651;
+}
+
+.btn-blue{
+background:#0066ff;
+}
+
+.btn-yellow{
+background:#ffb300;
+color:black;
+}
+
+.btn-red{
+background:red;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+background:rgba(255,255,255,.93);
+
+padding:45px 20px;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:68px;
+font-weight:900;
+
+color:#c40000;
+
+}
+
+.hero h2{
+
+font-size:34px;
+
+color:#002d8f;
+
+margin-top:10px;
+
+}
+
+.hero p{
+
+font-size:24px;
+font-weight:bold;
+
+margin-top:12px;
+
+color:#d10000;
+
+}
+
+.hero small{
+
+display:block;
+margin-top:12px;
+
+font-size:18px;
+
+color:#002d8f;
+
+}
+
+/* ================= MARQUEE ================= */
+
+.marquee{
+
+background:#ffd700;
+color:black;
+
+padding:10px;
+
+font-weight:bold;
+
+overflow:hidden;
+white-space:nowrap;
+
+}
+
+.marquee span{
+
+display:inline-block;
+padding-left:100%;
+
+animation:marquee 20s linear infinite;
+
+}
+
+@keyframes marquee{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-100%);
+}
+
+}
+
+/* ================= GRID ================= */
+
+.main-grid{
+
+width:98%;
+margin:auto;
+margin-top:15px;
+
+display:grid;
+grid-template-columns:1fr 2fr 1fr;
+
+gap:15px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.97);
+
+border-radius:16px;
+overflow:hidden;
+
+box-shadow:0 0 15px rgba(0,0,0,.35);
+
+}
+
+.card-header{
+
+background:#003399;
+padding:14px;
+
+font-size:22px;
+font-weight:800;
+
+text-align:center;
+
+color:white;
+
+}
+
+.card-body{
+
+padding:15px;
+color:black;
+
+}
+
+/* ================= TABLE ================= */
+
+table{
+
+width:100%;
+border-collapse:collapse;
+
+}
+
+th{
+
+background:#003399;
+color:white;
+
+padding:12px;
+
+}
+
+td{
+
+padding:12px;
+text-align:center;
+
+border-bottom:1px solid #ddd;
+
+}
+
+/* ================= TOP 1 ================= */
+
+.top1{
+
+background:#fff3a0;
+font-weight:bold;
+
+animation:topFlash 1s infinite;
+
+position:relative;
+
+}
+
+.top1::after{
+
+content:"👑 TOP 1";
+
+position:absolute;
+right:10px;
+top:50%;
+
+transform:translateY(-50%);
+
+font-size:12px;
+font-weight:bold;
+
+color:red;
+
+}
+
+@keyframes topFlash{
+
+0%{
+background:#fff3a0;
+}
+
+50%{
+background:#ffe000;
+}
+
+100%{
+background:#fff3a0;
+}
+
+}
+
+/* ================= TOP 5 ================= */
+
+.top5-item{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:12px 0;
+
+border-bottom:1px solid #ddd;
+
+font-weight:700;
+
+animation:slideTop5 1.2s ease;
+
+}
+
+@keyframes slideTop5{
+
+0%{
+opacity:0;
+transform:translateX(-30px);
+}
+
+100%{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+/* ================= RANK EFFECT ================= */
+
+.rank-up{
+
+background:#d7ffd7 !important;
+
+animation:rankUp .8s ease;
+
+}
+
+.rank-down{
+
+background:#ffd6d6 !important;
+
+animation:rankDown .8s ease;
+
+}
+
+@keyframes rankUp{
+
+0%{
+opacity:0;
+transform:translateY(20px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes rankDown{
+
+0%{
+opacity:0;
+transform:translateY(-20px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* ================= NEWS ================= */
+
+.news-item{
+
+display:flex;
+gap:10px;
+
+margin-bottom:15px;
+
+}
+
+.news-item img{
+
+width:100px;
+height:70px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+}
+
+.news-title{
+
+font-weight:700;
+margin-bottom:5px;
+
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+
+gap:10px;
+
+}
+
+.gallery img{
+
+width:100%;
+height:130px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+}
+
+/* ================= TV MODE ================= */
+
+.tv-mode{
+
+background:black !important;
+color:#00ff00 !important;
+
+}
+
+.tv-mode .card{
+
+background:#111 !important;
+
+}
+
+.tv-mode td,
+.tv-mode th,
+.tv-mode .card-body{
+
+color:#00ff00 !important;
+
+}
+
+/* ================= LOGIN ================= */
+
+.login-modal{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.8);
+
+display:none;
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+
+}
+
+.login-box{
+
+background:white;
+padding:30px;
+
+border-radius:15px;
+
+width:350px;
+
+}
+
+.login-box h2{
+
+text-align:center;
+margin-bottom:20px;
+
+color:black;
+
+}
+
+.login-box input{
+
+width:100%;
+padding:12px;
+
+margin-bottom:15px;
+
+border:1px solid #ccc;
+border-radius:10px;
+
+}
+
+.login-box button{
+
+width:100%;
+padding:12px;
+
+border:none;
+
+background:#003399;
+
+color:white;
+font-weight:bold;
+
+border-radius:10px;
+
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+
+background:#00164d;
+
+padding:30px;
+margin-top:30px;
+
+text-align:center;
+
+position:relative;
+
+}
+
+/* ================= VIEW COUNTER ================= */
+
+.view-counter{
+
+position:fixed;
+bottom:20px;
+left:50%;
+
+transform:translateX(-50%);
+
+background:rgba(0,0,0,.75);
+
+padding:12px 25px;
+
+border-radius:40px;
+
+font-weight:800;
+
+display:flex;
+align-items:center;
+gap:10px;
+
+backdrop-filter:blur(10px);
+
+border:2px solid rgba(255,255,255,.2);
+
+z-index:99999;
+
+}
+
+/* ================= QR CODE ================= */
+
+.qr-box{
+
+position:fixed;
+right:20px;
+bottom:20px;
+
+z-index:99999;
+
+}
+
+.qr-box img{
+
+width:140px;
+height:140px;
+
+background:white;
+
+padding:6px;
+
+border-radius:12px;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+.main-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.main-title{
+
+font-size:28px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+.hero h1{
+
+font-size:32px;
+
+}
+
+.hero h2{
+
+font-size:22px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.main-title{
+
+font-size:22px;
+
+}
+
+.sub-title{
+
+font-size:16px;
+
+}
+
+.clock{
+
+font-size:24px;
+
+}
+
+.qr-box img{
+
+width:90px;
+height:90px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- LOADING -->
+
+<div class="loading-screen" id="loadingScreen">
+
+<div class="loader"></div>
+
+<div class="loading-text">
+ĐANG TẢI DỮ LIỆU REALTIME...
+</div>
+
+</div>
+
+<!-- HEADER -->
+
+<div class="top-header">
+
+<div class="logo-area">
+
+<div class="logo">
+
+<img src="https://drive.google.com/thumbnail?id=1e_Go_DGDu-dNEg1waMEGHt5K6bcMPK0-&sz=w1000">
+
+</div>
+
+<div class="title-area">
+
+<div class="main-title">
+ĐẠI HỘI THỂ DỤC THỂ THAO XÃ KON GANG
+</div>
+
+<div class="sub-title">
+LẦN THỨ I - NĂM 2026
+</div>
+
+</div>
+
+</div>
+
+<div class="live-box">
+
+<div class="live">
+🔴 LIVE
+</div>
+
+<div class="clock-box">
+
+<div class="clock" id="clock">
+00:00:00
+</div>
+
+<div class="date" id="date">
+00/00/2026
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MENU -->
+
+<div class="menu">
+
+<ul>
+
+<li><a href="#">Trang chủ</a></li>
+<li><a href="#bxh">Bảng xếp hạng</a></li>
+<li><a href="#lich">Lịch thi đấu</a></li>
+<li><a href="#news">Tin tức</a></li>
+<li><a href="#gallery">Hình ảnh</a></li>
+
+</ul>
+
+</div>
+
+<!-- BUTTON -->
+
+<div class="top-buttons">
+
+<button class="btn btn-yellow" onclick="toggleTVMode()">
+📺 CHẾ ĐỘ TV
+</button>
+
+<button class="btn btn-green" onclick="toggleMusic()">
+🎵 BẬT NHẠC
+</button>
+
+<button class="btn btn-blue" onclick="showLogin()">
+🔐 ĐĂNG NHẬP
+</button>
+
+<button class="btn btn-red" onclick="window.open('https://youtube.com')">
+🔴 LIVESTREAM
+</button>
+
+</div>
+
+<!-- MARQUEE -->
+
+<div class="marquee">
+
+<span>
+🔥 ĐẠI HỘI TDTT XÃ KON GANG 2026 — HỆ THỐNG REALTIME TỰ ĐỘNG CẬP NHẬT BẢNG HUY CHƯƠNG 🔥
+</span>
+
+</div>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h2>
+ỦY BAN NHÂN DÂN XÃ KON GANG
+</h2>
+
+<h1>
+ĐẠI HỘI
+</h1>
+
+<h2>
+THỂ DỤC THỂ THAO XÃ KON GANG
+</h2>
+
+<p>
+“KHỎE ĐỂ XÂY DỰNG VÀ BẢO VỆ TỔ QUỐC”
+</p>
+
+<small>
+Kon Gang, từ ngày 20/05/2026 đến ngày 27/05/2026
+</small>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main-grid">
+
+<!-- TOP 5 -->
+
+<div class="card">
+
+<div class="card-header">
+TOP 5 ĐƠN VỊ DẪN ĐẦU
+</div>
+
+<div class="card-body" id="top5">
+
+Đang tải dữ liệu...
+
+</div>
+
+</div>
+
+<!-- BXH -->
+
+<div class="card" id="bxh">
+
+<div class="card-header">
+BẢNG XẾP HẠNG HUY CHƯƠNG REALTIME
+</div>
+
+<div class="card-body">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Hạng</th>
+<th>Đơn vị</th>
+<th>🥇</th>
+<th>🥈</th>
+<th>🥉</th>
+<th>Tổng</th>
+
+</tr>
+
+</thead>
+
+<tbody id="table-body">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<!-- LỊCH -->
+
+<div class="card" id="lich">
+
+<div class="card-header">
+LỊCH THI ĐẤU
+</div>
+
+<div class="card-body">
+
+<p>20/05/2026 - Bóng chuyền</p>
+<p>21/05/2026 - Kéo co</p>
+<p>22/05/2026 - Bắn nỏ</p>
+<p>23/05/2026 - Bóng bàn</p>
+<p>24/05/2026 - Đẩy gậy</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- NEWS -->
+
+<div class="main-grid">
+
+<div class="card" id="news">
+
+<div class="card-header">
+TIN TỨC MỚI NHẤT
+</div>
+
+<div class="card-body">
+
+<div class="news-item">
+
+<img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?q=80&w=1000">
+
+<div>
+
+<div class="news-title">
+Khai mạc Đại hội TDTT xã Kon Gang 2026
+</div>
+
+<div>
+Đại hội diễn ra sôi nổi với hàng nghìn vận động viên tham gia.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card" id="gallery">
+
+<div class="card-header">
+HÌNH ẢNH ĐẠI HỘI
+</div>
+
+<div class="card-body">
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?q=80&w=1000">
+
+<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1000">
+
+<img src="https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf?q=80&w=1000">
+
+<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=1000">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+<h2>
+ĐẠI HỘI TDTT XÃ KON GANG LẦN I - 2026
+</h2>
+
+<br>
+
+<p>
+ĐOÀN KẾT - TRUNG THỰC - CAO THƯỢNG - TIẾN BỘ
+</p>
+
+</div>
+
+<!-- VIEW -->
+
+<div class="view-counter">
+
+<span style="font-size:24px;">
+👁️
+</span>
+
+<span>
+Lượt truy cập:
+</span>
+
+<span id="viewCounter">
+0
+</span>
+
+</div>
+
+<!-- QR -->
+
+<div class="qr-box" id="qrcode">
+</div>
+
+<!-- LOGIN -->
+
+<div class="login-modal" id="loginModal">
+
+<div class="login-box">
+
+<h2>ĐĂNG NHẬP ADMIN</h2>
+
+<input type="text" id="username" placeholder="Tên đăng nhập">
+
+<input type="password" id="password" placeholder="Mật khẩu">
+
+<button onclick="loginAdmin()">
+ĐĂNG NHẬP
+</button>
+
+</div>
+
+</div>
+
+<!-- MUSIC -->
+
+<audio id="bgmusic" loop>
+
+<source src="nhac.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- SCRIPT -->
+
+<script>
+
+/* ================= CLOCK ================= */
+
+function updateClock(){
+
+const now = new Date();
+
+document.getElementById("clock").innerHTML =
+now.toLocaleTimeString("vi-VN");
+
+document.getElementById("date").innerHTML =
+now.toLocaleDateString("vi-VN",{
+
+weekday:'long',
+year:'numeric',
+month:'2-digit',
+day:'2-digit'
+
+});
+
+}
+
+setInterval(updateClock,1000);
+
+updateClock();
+
+/* ================= TV MODE ================= */
+
+function toggleTVMode(){
+
+document.body.classList.toggle("tv-mode");
+
+}
+
+/* ================= MUSIC ================= */
+
+function toggleMusic(){
+
+const music =
+document.getElementById("bgmusic");
+
+if(music.paused){
+
+music.play();
+
+}else{
+
+music.pause();
+
+}
+
+}
+
+/* ================= LOGIN ================= */
+
+function showLogin(){
+
+document.getElementById("loginModal").style.display="flex";
+
+}
+
+function loginAdmin(){
+
+const user =
+document.getElementById("username").value;
+
+const pass =
+document.getElementById("password").value;
+
+if(user==="admin" && pass==="123456"){
+
+alert("Đăng nhập thành công");
+
+document.getElementById("loginModal").style.display="none";
+
+}else{
+
+alert("Sai tài khoản hoặc mật khẩu");
+
+}
+
+}
+
+/* ================= API ================= */
+
+const API_URL =
+"https://script.google.com/macros/s/AKfycbwdNPpdRcArWDF8nD-RWr2JMm3WH66j_Az4pHLoeja9HJZK8a_Ha2MpDEUK_h3xJ99k8A/exec";
+
+/* ================= CACHE ================= */
+
+let previousRanks = {};
+
+/* ================= AUTO LOAD ================= */
+
+window.addEventListener("load",()=>{
+
+loadData();
+
+updateViews();
+
+generateQRCode();
+
+setTimeout(()=>{
+
+document.getElementById("loadingScreen").style.opacity="0";
+
+setTimeout(()=>{
+
+document.getElementById("loadingScreen").style.display="none";
+
+},500);
+
+},1500);
+
+});
+
+/* ================= SORT ================= */
+
+function sortMedals(data){
+
+return data.sort((a,b)=>{
+
+const goldA = Number(a[2]) || 0;
+const goldB = Number(b[2]) || 0;
+
+const silverA = Number(a[3]) || 0;
+const silverB = Number(b[3]) || 0;
+
+const bronzeA = Number(a[4]) || 0;
+const bronzeB = Number(b[4]) || 0;
+
+if(goldB !== goldA){
+return goldB - goldA;
+}
+
+if(silverB !== silverA){
+return silverB - silverA;
+}
+
+return bronzeB - bronzeA;
+
+});
+
+}
+
+/* ================= LOAD DATA ================= */
+
+async function loadData(){
+
+try{
+
+const response =
+await fetch(API_URL + "?t=" + Date.now(),{
+cache:"no-store"
+});
+
+const rawData =
+await response.json();
+
+let data = rawData.slice(1);
+
+data = sortMedals(data);
+
+localStorage.setItem(
+"cachedRealtimeData",
+JSON.stringify(data)
+);
+
+const tbody =
+document.getElementById("table-body");
+
+const top5 =
+document.getElementById("top5");
+
+tbody.innerHTML="";
+top5.innerHTML="";
+
+data.forEach((item,index)=>{
+
+const rank = index + 1;
+
+const oldRank =
+previousRanks[item[1]] || rank;
+
+let rankClass = "";
+
+if(rank < oldRank){
+
+rankClass = "rank-up";
+
+}else if(rank > oldRank){
+
+rankClass = "rank-down";
+
+}
+
+previousRanks[item[1]] = rank;
+
+const total =
+(Number(item[2])||0)+
+(Number(item[3])||0)+
+(Number(item[4])||0);
+
+tbody.innerHTML += `
+
+<tr class="
+${rank==1?'top1':''}
+${rankClass}
+">
+
+<td>${rank}</td>
+
+<td>
+${rank==1?'👑':''}
+${item[1]}
+</td>
+
+<td>${item[2]}</td>
+
+<td>${item[3]}</td>
+
+<td>${item[4]}</td>
+
+<td>${total}</td>
+
+</tr>
+
+`;
+
+});
+
+/* ================= TOP 5 ================= */
+
+data.slice(0,5).forEach((item,index)=>{
+
+const total =
+(Number(item[2])||0)+
+(Number(item[3])||0)+
+(Number(item[4])||0);
+
+top5.innerHTML += `
+
+<div class="top5-item">
+
+<div>
+
+${index==0?'🥇':
+index==1?'🥈':
+index==2?'🥉':
+'🏅'}
+
+${item[1]}
+
+</div>
+
+<div>
+${total} HC
+</div>
+
+</div>
+
+`;
+
+});
+
+}catch(error){
+
+console.log(error);
+
+/* ================= CACHE ================= */
+
+const cached =
+localStorage.getItem("cachedRealtimeData");
+
+if(cached){
+
+const data =
+JSON.parse(cached);
+
+const tbody =
+document.getElementById("table-body");
+
+tbody.innerHTML="";
+
+data.forEach((item,index)=>{
+
+const total =
+(Number(item[2])||0)+
+(Number(item[3])||0)+
+(Number(item[4])||0);
+
+tbody.innerHTML += `
+
+<tr class="${index==0?'top1':''}">
+
+<td>${index+1}</td>
+
+<td>${item[1]}</td>
+
+<td>${item[2]}</td>
+
+<td>${item[3]}</td>
+
+<td>${item[4]}</td>
+
+<td>${total}</td>
+
+</tr>
+
+`;
+
+});
+
+}
+
+}
+
+}
+
+/* ================= AUTO REFRESH ================= */
+
+setInterval(()=>{
+
+loadData();
+
+},5000);
+
+/* ================= VIEW ================= */
+
+function updateViews(){
+
+let views =
+localStorage.getItem("website_views");
+
+if(!views){
+
+views = 1;
+
+}else{
+
+views = Number(views) + 1;
+
+}
+
+localStorage.setItem(
+"website_views",
+views
+);
+
+document.getElementById("viewCounter").innerHTML =
+views.toLocaleString("vi-VN");
+
+}
+
+/* ================= QR CODE ================= */
+
+function generateQRCode(){
+
+const currentURL =
+window.location.href;
+
+document.getElementById("qrcode").innerHTML = `
+
+<img src="
+https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(currentURL)}
+">
+
+`;
+
+}
+
+/* ================= FULLSCREEN ================= */
+
+document.addEventListener("keydown",function(e){
+
+if(e.key==="F8"){
+
+document.documentElement.requestFullscreen();
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
